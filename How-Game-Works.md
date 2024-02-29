@@ -11,6 +11,8 @@ numbers within the row, column or square.
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_square_instuctions_photo4.png)
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_KeyPad_instuction_photo2.png)
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_Keypad_instuctions_photo6.png)
+![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_btnNewGame_instuctions_photo5.png)
+
 
 ***
 [Back to Home](./Home)
