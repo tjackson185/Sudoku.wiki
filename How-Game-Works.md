@@ -7,6 +7,9 @@ Sudoku is played on a grid of 9 x 9 spaces. Within the rows and columns are 9 â€
 Each row, column and square (9 spaces each) needs to be filled out with the numbers 1-9, without repeating any 
 numbers within the row, column or square.
 
+![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_instuctions_photo1.png)
+
+
 ***
 [Back to Home](./Home)
 ***
