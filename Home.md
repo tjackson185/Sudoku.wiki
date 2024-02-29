@@ -8,4 +8,4 @@
 ![sudoku full screen](https://github.com/tjackson185/Sudoku/blob/main/Images/fullscreen-400X300.png)
 
 
-Take a look at how this [Sudoku](./) game works
+Take a look at how this [Sudoku](./How Game Works) game works
