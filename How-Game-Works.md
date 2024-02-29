@@ -9,6 +9,7 @@ numbers within the row, column or square.
 
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_instuctions_photo1.png)
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_square_instuctions_photo4.png)
+![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_KeyPad_instuction_photo2.png)
 
 ***
 [Back to Home](./Home)
