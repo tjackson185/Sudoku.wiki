@@ -6,3 +6,6 @@
     Each row, column and square (9 spaces each) needs to be filled out with the numbers 1-9, without repeating any 
     numbers within the row, column or square.
 ![sudoku full screen](https://github.com/tjackson185/Sudoku/blob/main/Images/fullscreen-400X300.png)
+
+
+Take a look at how this [Sudoku]() game works
