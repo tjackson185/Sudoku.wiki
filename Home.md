@@ -9,3 +9,7 @@
 
 
 Take a look at how this [Sudoku](./How-Game-Works) game works
+
+Give [Sudoku]( https://tjackson185.github.io/Sudoku/) a try.
+
+[Sudoku source code](./)
