@@ -8,7 +8,7 @@ Each row, column and square (9 spaces each) needs to be filled out with the numb
 numbers within the row, column or square.
 
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_instuctions_photo1.png)
-
+![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_square_instuctions_photo4.png)
 
 ***
 [Back to Home](./Home)
