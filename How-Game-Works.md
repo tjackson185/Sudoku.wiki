@@ -1,4 +1,4 @@
-[Home](./Home)
+[<<-Sudoku Wiki](./Home)
 ***
 
 # Sudoku How to
@@ -15,5 +15,5 @@ numbers within the row, column or square.
 ![sudoku help](https://github.com/tjackson185/Sudoku/blob/main/Images/sudoku_btnMenu_instuctions_photo3.png)
 
 ***
-[Back to Home](./Home)
+[<<-Sudoku Wiki](./Home)
 ***
