@@ -14,4 +14,4 @@ Give [Sudoku]( https://tjackson185.github.io/Sudoku/) a try.
 
 [Sudoku source code](../)
 ****
-### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home/_edit)
+### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home-Wiki)
